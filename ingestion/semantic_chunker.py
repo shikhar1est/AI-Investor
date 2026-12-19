@@ -59,11 +59,12 @@ if __name__ == "__main__":
         )
 
     embeddings = AzureOpenAIEmbeddings(
-        model = "text-embedding-ada-002",
+        model = "text-embedding-3-small",
         azure_endpoint=endpoint,
         api_key=api_key,
         api_version=api_version
     )
+    //he
 
     markdown_file = "../data/markdown/2024_Apple.md"
 
