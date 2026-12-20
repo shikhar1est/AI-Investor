@@ -64,7 +64,7 @@ if __name__ == "__main__":
         api_key=api_key,
         api_version=api_version
     )
-    //he
+    
 
     markdown_file = "../data/markdown/2024_Apple.md"
 
